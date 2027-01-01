@@ -1,0 +1,217 @@
+{
+  "loja": "DNunesTech",
+  "site": "http://dnunestech.com.br",
+  "atualizadoEm": "2026-12-31T22:36:00-03:00",
+  "itens": [
+    {
+      "titulo": "Kit Upgrade AM4 Ryzen 7 5700X3D + MSI MPG B550 Gaming Plus + 16GB XPG Spectrix D35G RGB",
+      "categoria": "Informática",
+      "preco": 3999,
+      "vendido": false
+    },
+    {
+      "titulo": "Processador AMD Ryzen 7 5700X3D NOVO",
+      "categoria": "Processador",
+      "preco": 2199,
+      "vendido": false
+    },
+    {
+      "titulo": "Placa-mãe MSI MPG B550 Gaming Plus",
+      "categoria": "Informática",
+      "preco": 999,
+      "vendido": false
+    },
+    {
+      "titulo": "SSD Corsair MP600 Core XT 1TB",
+      "categoria": "Informática",
+      "preco": 1299,
+      "vendido": false
+    },
+    {
+      "titulo": "Water cooler Corsair iCUE H150 RGB 360mm",
+      "categoria": "Informática",
+      "preco": 599,
+      "vendido": false
+    },
+    {
+      "titulo": "Fonte C3Tech PS-G850 850W",
+      "categoria": "Informática",
+      "preco": 449,
+      "vendido": false
+    },
+    {
+      "titulo": "Gabinete Redragon Wideload Pro",
+      "categoria": "Informática",
+      "preco": 349,
+      "vendido": false
+    },
+    {
+      "titulo": "Kit 8 fans Aerocool ARGB 120mm",
+      "categoria": "Informática",
+      "preco": 299,
+      "vendido": false
+    },
+    {
+      "titulo": "Processador AMD Ryzen 5 7600X",
+      "categoria": "Processador",
+      "preco": 1099,
+      "vendido": false
+    },
+    {
+      "titulo": "Memória XPG Spectrix D35G 8GB DDR4 3200MHz RGB CL16",
+      "categoria": "Memórias",
+      "preco": 529,
+      "vendido": false
+    },
+    {
+      "titulo": "Memória XPG Spectrix D35G 16GB DDR4 3200MHz RGB CL16",
+      "categoria": "Memórias",
+      "preco": 1099,
+      "vendido": false
+    },
+    {
+      "titulo": "Kit Asgard Valkyrie RGB 32GB (2×16GB) DDR4 3200MHz branco",
+      "categoria": "Memórias",
+      "preco": 1999,
+      "vendido": true
+    },
+    {
+      "titulo": "Kit Asgard 16GB (2×8GB) DDR4 3600MHz branco",
+      "categoria": "Memórias",
+      "preco": 749,
+      "vendido": false
+    },
+    {
+      "titulo": "Kit TeamGroup T-Force Vulcan 16GB (2×8GB) DDR4 3200MHz CL16 vermelho",
+      "categoria": "Memórias",
+      "preco": 799,
+      "vendido": false
+    },
+    {
+      "titulo": "Memória Asgard 8GB DDR4 3600MHz branca avulsa",
+      "categoria": "Memórias",
+      "preco": 399,
+      "vendido": false
+    },
+    {
+      "titulo": "Placa Soundcraft Multi Digital Card 32 canais (Si Expression)",
+      "categoria": "Áudio",
+      "preco": 1899,
+      "vendido": false
+    },
+    {
+      "titulo": "Webcam Redragon Fobos GW600 HD 720p",
+      "categoria": "Periféricos",
+      "preco": 169,
+      "vendido": false
+    },
+    {
+      "titulo": "Mouse Redragon Invader M719 RGB",
+      "categoria": "Periféricos",
+      "preco": 119,
+      "vendido": false
+    },
+    {
+      "titulo": "Mouse Redragon Brancoala B703 edição especial",
+      "categoria": "Periféricos",
+      "preco": 99,
+      "vendido": false
+    },
+    {
+      "titulo": "Hub Pichau Feather P1 PWM/ARGB",
+      "categoria": "Hubs e acessórios",
+      "preco": 69,
+      "vendido": false
+    },
+    {
+      "titulo": "Hub JEYI 11 em 1 PWM/ARGB",
+      "categoria": "Hubs e acessórios",
+      "preco": 45,
+      "vendido": false
+    },
+    {
+      "titulo": "Calculadora científica Casio fx-82MS 2ª edição",
+      "categoria": "Hubs e acessórios",
+      "preco": 79,
+      "vendido": false
+    },
+    {
+      "titulo": "Serra de bancada Stanley SST1801-B2 10\\\"",
+      "categoria": "Ferramentas",
+      "preco": 1299,
+      "vendido": false
+    },
+    {
+      "titulo": "Guincho de transferência Eleve hidráulico até 150 kg",
+      "categoria": "Saúde e mobilidade",
+      "preco": 1799,
+      "vendido": false
+    },
+    {
+      "titulo": "Copo térmico Quati 473 ml com tampa",
+      "categoria": "Casa e cozinha",
+      "preco": 69,
+      "vendido": false
+    },
+    {
+      "titulo": "Sensor de graduação 8mm Protti PT222",
+      "categoria": "Peças têxteis",
+      "preco": 160,
+      "vendido": false
+    },
+    {
+      "titulo": "Sensor 12mm fim de curso Protti PT222 / PT223 / PT242",
+      "categoria": "Peças têxteis",
+      "preco": 160,
+      "vendido": false
+    },
+    {
+      "titulo": "Par de flight cases sob medida p/ dBTechnologies ES802",
+      "categoria": "Áudio",
+      "preco": 1999,
+      "vendido": false
+    },
+    {
+      "titulo": "Encoder Protti PT222 / PT242",
+      "categoria": "Peças têxteis",
+      "preco": 249,
+      "vendido": false
+    },
+    {
+      "titulo": "Gabinete Gamer Cougar Archon 2 Mesh RGB Branco",
+      "categoria": "Informática",
+      "preco": 299,
+      "vendido": false
+    },
+    {
+      "titulo": "Gabinete Gamer DarkFlash DLM23 Branco RGB",
+      "categoria": "Informática",
+      "preco": 349,
+      "vendido": false
+    },
+    {
+      "titulo": "Assador Rotativo a Gás Arke AGR-05 5 Espetos",
+      "categoria": "Casa e cozinha",
+      "preco": 729,
+      "vendido": false
+    },
+    {
+      "titulo": "Casco de Botijão de Gás P13 Vazio",
+      "categoria": "Casa e cozinha",
+      "preco": 160,
+      "vendido": true
+    },
+    {
+      "titulo": "Cooler Aerocool Cylon 3H ARGB PWM",
+      "categoria": "Informática",
+      "preco": 129,
+      "vendido": false
+    },
+    {
+      "titulo": "Processador AMD Ryzen 5 4600G com cooler original Wraith",
+      "categoria": "Informática",
+      "preco": 499,
+      "vendido": true
+    }
+  ]
+}

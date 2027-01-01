@@ -5,7 +5,7 @@
 var WHATSAPP = "5547997948412";
 // Endereço do botão flutuante do Facebook (perfil ou página da loja).
 // Vazio = o botão não aparece. Cole o link entre as aspas para mostrar.
-var FACEBOOK = "";
+var FACEBOOK = "https://www.facebook.com/marketplace/profile/100001755823436";
 
 var ITENS = [];   // preenchida com o itens.json, no fim deste arquivo
 

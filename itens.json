@@ -4,214 +4,663 @@
   "atualizadoEm": "2026-12-31T22:36:00-03:00",
   "itens": [
     {
+      "id": 0,
       "titulo": "Kit Upgrade AM4 Ryzen 7 5700X3D + MSI MPG B550 Gaming Plus + 16GB XPG Spectrix D35G RGB",
       "categoria": "Informática",
       "preco": 3999,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": true,
+      "precoNota": "o kit · avulso somaria R$ 4.297",
+      "unidade": "kit",
+      "estado": "Tudo novo, nunca usado · Montado em PC gamer novo na caixa",
+      "estadoUsado": false,
+      "specs": "Kit upgrade AM4 com tudo NOVO, nunca usado, montado num PC gamer novo, na caixa — pode ver funcionando antes de fechar. Processador Ryzen 7 5700X3D: 8 núcleos/16 threads e 96 MB de cache com 3D V-Cache, o melhor processador de jogos da plataforma AM4 (sem vídeo integrado e sem cooler). Placa-mãe MSI MPG B550 Gaming Plus, formato ATX da linha MPG. Memória XPG Spectrix D35G RGB de 16GB DDR4 3200MHz em 1 pente, deixando slots livres para expandir depois. Comprando as peças avulsas sairia por R$ 4.297; no kit, {preco}. Vendo o kit, as peças avulsas ou o PC completo. Fotos ilustrativas dos modelos.",
+      "fotos": [
+        "fotos/00-kit-upgrade-am4-ryzen-7-5700x3d-msi-mpg-b5-1.jpg",
+        "fotos/00-kit-upgrade-am4-ryzen-7-5700x3d-msi-mpg-b5-2.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/2173087956687614"
     },
     {
+      "id": 1,
       "titulo": "Processador AMD Ryzen 7 5700X3D NOVO",
       "categoria": "Processador",
       "preco": 2199,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": true,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Novo, nunca usado · Montado em PC gamer novo na caixa",
+      "estadoUsado": false,
+      "specs": "8 núcleos/16 threads, 3,0 GHz base e 4,1 GHz boost, 96 MB de cache L3 com 3D V-Cache, soquete AM4 e memória DDR4. Sem vídeo integrado e sem cooler. Processador fora de linha e esgotado nas lojas — o melhor para jogos na plataforma AM4. Novo, nunca usado: está montado num PC gamer novo, na caixa, e pode ser visto funcionando antes de fechar. Foto ilustrativa do modelo.",
+      "fotos": [
+        "fotos/01-processador-amd-ryzen-7-5700x3d-novo-1.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/2392149944873881"
     },
     {
+      "id": 2,
       "titulo": "Placa-mãe MSI MPG B550 Gaming Plus",
       "categoria": "Informática",
       "preco": 999,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": true,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Nova, nunca usada · Montada em PC gamer novo na caixa",
+      "estadoUsado": false,
+      "specs": "Soquete AM4, memória DDR4, formato ATX e slot M.2 Gen4. Placa fora de linha e esgotada no varejo nacional. Nova, nunca usada: está montada num PC gamer novo, na caixa, e pode ser vista funcionando antes de fechar. Vendo a peça avulsa ou o PC completo. Foto ilustrativa do modelo.",
+      "fotos": [
+        "fotos/00-kit-upgrade-am4-ryzen-7-5700x3d-msi-mpg-b5-2.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/4506852156295288"
     },
     {
+      "id": 3,
       "titulo": "SSD Corsair MP600 Core XT 1TB",
       "categoria": "Informática",
       "preco": 1299,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": true,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Novo, nunca usado · Montado em PC gamer novo na caixa",
+      "estadoUsado": false,
+      "specs": "SSD NVMe PCIe Gen4 formato M.2, 1TB de capacidade. Novo, nunca usado: está montado num PC gamer novo, na caixa, e pode ser visto funcionando antes de fechar. Vendo a peça avulsa ou o PC completo. Foto ilustrativa do modelo.",
+      "fotos": [
+        "fotos/03-ssd-corsair-mp600-core-xt-1tb-1.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1477573250747326"
     },
     {
+      "id": 4,
       "titulo": "Water cooler Corsair iCUE H150 RGB 360mm",
       "categoria": "Informática",
       "preco": 599,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": true,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Novo, nunca usado · Montado em PC gamer novo na caixa",
+      "estadoUsado": false,
+      "specs": "Radiador de 360 mm com 3 fans RGB. Modelo esgotado nas lojas. Novo, nunca usado: está montado num PC gamer novo, na caixa, e pode ser visto funcionando antes de fechar. Vendo a peça avulsa ou o PC completo. Foto ilustrativa do modelo.",
+      "fotos": [
+        "fotos/04-water-cooler-corsair-icue-h150-rgb-360mm-1.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1223257880056670"
     },
     {
+      "id": 5,
       "titulo": "Fonte C3Tech PS-G850 850W",
       "categoria": "Informática",
       "preco": 449,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": true,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Nova, nunca usada · Montada em PC gamer novo na caixa",
+      "estadoUsado": false,
+      "specs": "850W, certificação 80 Plus Bronze e cabeamento full modular. Nova, nunca usada: está montada num PC gamer novo, na caixa, e pode ser vista funcionando antes de fechar. Vendo a peça avulsa ou o PC completo. Foto ilustrativa do modelo.",
+      "fotos": [
+        "fotos/05-fonte-c3tech-ps-g850-850w-1.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1537706054929634"
     },
     {
+      "id": 6,
       "titulo": "Gabinete Redragon Wideload Pro",
       "categoria": "Informática",
       "preco": 349,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": true,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Novo, nunca usado · PC gamer novo montado nele, na caixa",
+      "estadoUsado": false,
+      "specs": "Mid tower ATX com lateral de vidro temperado. Vendido SEM fans e SEM fonte — os fans são vendidos à parte. Novo, nunca usado: o PC gamer novo está montado nele, na caixa, e pode ser visto funcionando antes de fechar. Vendo o gabinete avulso ou o PC completo. Foto ilustrativa do modelo.",
+      "fotos": [
+        "fotos/06-gabinete-redragon-wideload-pro-1.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1691038302399918"
     },
     {
+      "id": 7,
       "titulo": "Kit 8 fans Aerocool ARGB 120mm",
       "categoria": "Informática",
       "preco": 299,
-      "vendido": false
+      "quantidade": null,
+      "vendido": false,
+      "novo": true,
+      "precoNota": "o kit",
+      "unidade": null,
+      "estado": "Kit com 8 fans · Novos, nunca usados · Instalados em PC gamer novo na caixa",
+      "estadoUsado": false,
+      "specs": "8 fans de 120 mm com iluminação ARGB, instalados num PC gamer novo, na caixa. Novos, nunca usados, e podem ser vistos funcionando antes de fechar. Vendo o kit avulso ou o PC completo. Foto ilustrativa do modelo.",
+      "fotos": [
+        "fotos/07-kit-8-fans-aerocool-argb-120mm-1.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1540798454618174"
     },
     {
+      "id": 8,
       "titulo": "Processador AMD Ryzen 5 7600X",
       "categoria": "Processador",
       "preco": 1099,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Novo lacrado · Sem cooler",
+      "estadoUsado": false,
+      "specs": "6 núcleos/12 threads, 4,7–5,3 GHz, 38 MB de cache, socket AM5 Zen 4, vídeo integrado Radeon, DDR5, desbloqueado.",
+      "fotos": [
+        "fotos/08-processador-amd-ryzen-5-7600x-1.jpg",
+        "fotos/08-processador-amd-ryzen-5-7600x-2.jpg",
+        "fotos/08-processador-amd-ryzen-5-7600x-3.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1817079579407760"
     },
     {
+      "id": 9,
       "titulo": "Memória XPG Spectrix D35G 8GB DDR4 3200MHz RGB CL16",
       "categoria": "Memórias",
       "preco": 529,
-      "vendido": false
+      "quantidade": 11,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "cada · par 2×8GB por R$ 999",
+      "unidade": "un.",
+      "estado": "Novas lacradas",
+      "estadoUsado": false,
+      "specs": "Modelo AX4U32008G16A-SBKD35G, preta, CL16-20-20, 1,35V.",
+      "fotos": [
+        "fotos/09-memoria-xpg-spectrix-d35g-8gb-ddr4-3200mhz-1.jpg",
+        "fotos/09-memoria-xpg-spectrix-d35g-8gb-ddr4-3200mhz-2.jpg",
+        "fotos/09-memoria-xpg-spectrix-d35g-8gb-ddr4-3200mhz-3.jpg",
+        "fotos/09-memoria-xpg-spectrix-d35g-8gb-ddr4-3200mhz-4.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1193761909713577"
     },
     {
+      "id": 10,
       "titulo": "Memória XPG Spectrix D35G 16GB DDR4 3200MHz RGB CL16",
       "categoria": "Memórias",
       "preco": 1099,
-      "vendido": false
+      "quantidade": 2,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "cada",
+      "unidade": "un.",
+      "estado": "Novas lacradas",
+      "estadoUsado": false,
+      "specs": "Modelo AX4U320016G16A-SBKD35G, preta, CL16-20-20, 1,35V.",
+      "fotos": [
+        "fotos/10-memoria-xpg-spectrix-d35g-16gb-ddr4-3200mh-1.jpg",
+        "fotos/10-memoria-xpg-spectrix-d35g-16gb-ddr4-3200mh-2.jpg",
+        "fotos/10-memoria-xpg-spectrix-d35g-16gb-ddr4-3200mh-3.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1025053494011643"
     },
     {
+      "id": 11,
       "titulo": "Kit Asgard Valkyrie RGB 32GB (2×16GB) DDR4 3200MHz branco",
       "categoria": "Memórias",
       "preco": 1999,
-      "vendido": true
+      "quantidade": 1,
+      "vendido": true,
+      "novo": false,
+      "precoNota": "o kit",
+      "unidade": "kit",
+      "estado": "Novo sem uso · Caixa aberta só para ver, nunca instalado",
+      "estadoUsado": false,
+      "specs": "2 módulos de 16GB (32GB no total), DDR4 3200MHz, dissipador branco, RGB, na caixa original. Nunca foi instalado.",
+      "fotos": [
+        "fotos/11-kit-asgard-valkyrie-rgb-32gb-216gb-ddr4-32-1.jpg",
+        "fotos/11-kit-asgard-valkyrie-rgb-32gb-216gb-ddr4-32-2.jpg"
+      ],
+      "marketplace": ""
     },
     {
+      "id": 12,
       "titulo": "Kit Asgard 16GB (2×8GB) DDR4 3600MHz branco",
       "categoria": "Memórias",
       "preco": 749,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "por kit",
+      "unidade": "kit",
+      "estado": "Na embalagem",
+      "estadoUsado": false,
+      "specs": "2 módulos de 8GB, cor branca.",
+      "fotos": [
+        "fotos/12-kit-asgard-16gb-28gb-ddr4-3600mhz-branco-1.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1152368654270878"
     },
     {
+      "id": 13,
       "titulo": "Kit TeamGroup T-Force Vulcan 16GB (2×8GB) DDR4 3200MHz CL16 vermelho",
       "categoria": "Memórias",
       "preco": 799,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "o kit",
+      "unidade": "kit",
+      "estado": "Novo, sem uso",
+      "estadoUsado": false,
+      "specs": "Modelo TLPRD48G3200HC16FBK, CL16-20-20-40, 1,35V, sem LED. Retirado de PC novo, sem caixa.",
+      "fotos": [
+        "fotos/13-kit-teamgroup-t-force-vulcan-16gb-28gb-ddr-1.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1673198914301807"
     },
     {
+      "id": 14,
       "titulo": "Memória Asgard 8GB DDR4 3600MHz branca avulsa",
       "categoria": "Memórias",
       "preco": 399,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Na embalagem",
+      "estadoUsado": false,
+      "specs": "Módulo avulso de 8GB, cor branca.",
+      "fotos": [
+        "fotos/14-memoria-asgard-8gb-ddr4-3600mhz-branca-avu-1.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1903382407347310"
     },
     {
+      "id": 15,
       "titulo": "Placa Soundcraft Multi Digital Card 32 canais (Si Expression)",
       "categoria": "Áudio",
       "preco": 1899,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Usada, testada e funcionando",
+      "estadoUsado": true,
+      "specs": "32×32 USB (PC)/FireWire + 8×8 ADAT. Compatível com Si Expression 1/2/3, Si Compact e Si Performer. Gravação multipista.",
+      "fotos": [
+        "fotos/15-placa-soundcraft-multi-digital-card-32-can-1.jpg",
+        "fotos/15-placa-soundcraft-multi-digital-card-32-can-2.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1605038598104757"
     },
     {
+      "id": 16,
       "titulo": "Webcam Redragon Fobos GW600 HD 720p",
       "categoria": "Periféricos",
       "preco": 169,
-      "vendido": false
+      "quantidade": 2,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "cada",
+      "unidade": "un.",
+      "estado": "Novas na caixa",
+      "estadoUsado": false,
+      "specs": "720p a 30fps, microfone duplo com redução de ruído, foco fixo, USB plug and play.",
+      "fotos": [
+        "fotos/16-webcam-redragon-fobos-gw600-hd-720p-1.jpg",
+        "fotos/16-webcam-redragon-fobos-gw600-hd-720p-2.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/2069070960423175"
     },
     {
+      "id": 17,
       "titulo": "Mouse Redragon Invader M719 RGB",
       "categoria": "Periféricos",
       "preco": 119,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Novo",
+      "estadoUsado": false,
+      "specs": "Sensor Pixart PMW3325, até 10.000 DPI, RGB, 7 botões programáveis, 1000Hz.",
+      "fotos": [
+        "fotos/17-mouse-redragon-invader-m719-rgb-1.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1701979194703300"
     },
     {
+      "id": 18,
       "titulo": "Mouse Redragon Brancoala B703 edição especial",
       "categoria": "Periféricos",
       "preco": 99,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Novo na caixa",
+      "estadoUsado": false,
+      "specs": "Sensor Pixart PAW3212, até 7.200 DPI, RGB, 5 botões programáveis, USB, cabo de 1,8 m.",
+      "fotos": [
+        "fotos/18-mouse-redragon-brancoala-b703-edicao-espec-1.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1847033529902331"
     },
     {
+      "id": 19,
       "titulo": "Hub Pichau Feather P1 PWM/ARGB",
       "categoria": "Hubs e acessórios",
       "preco": 69,
-      "vendido": false
+      "quantidade": 2,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "cada",
+      "unidade": "un.",
+      "estado": "Novos na caixa",
+      "estadoUsado": false,
+      "specs": "5 portas PWM 4 pinos + 5 ARGB 5V 3 pinos, sincronização com a placa-mãe, alimentação SATA, controle remoto.",
+      "fotos": [
+        "fotos/19-hub-pichau-feather-p1-pwm-argb-1.jpg",
+        "fotos/19-hub-pichau-feather-p1-pwm-argb-2.jpg",
+        "fotos/19-hub-pichau-feather-p1-pwm-argb-3.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1559953765952747"
     },
     {
+      "id": 20,
       "titulo": "Hub JEYI 11 em 1 PWM/ARGB",
       "categoria": "Hubs e acessórios",
       "preco": 45,
-      "vendido": false
+      "quantidade": 5,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "cada",
+      "unidade": "un.",
+      "estado": "Novos na caixa",
+      "estadoUsado": false,
+      "specs": "6 portas para ventoinhas PWM 12V + 5 ARGB 5V, sincronização com a placa-mãe, alimentação SATA.",
+      "fotos": [
+        "fotos/20-hub-jeyi-11-em-1-pwm-argb-1.jpg",
+        "fotos/20-hub-jeyi-11-em-1-pwm-argb-2.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/29538390005814307"
     },
     {
+      "id": 21,
       "titulo": "Calculadora científica Casio fx-82MS 2ª edição",
       "categoria": "Hubs e acessórios",
       "preco": 79,
-      "vendido": false
+      "quantidade": 3,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "cada",
+      "unidade": "un.",
+      "estado": "Novas lacradas",
+      "estadoUsado": false,
+      "specs": "240 funções, visor de 2 linhas com 10+2 dígitos, pilha AAA.",
+      "fotos": [
+        "fotos/21-calculadora-cientifica-casio-fx-82ms-2-edi-1.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1540038274677109"
     },
     {
-      "titulo": "Serra de bancada Stanley SST1801-B2 10\\\"",
+      "id": 22,
+      "titulo": "Serra de bancada Stanley SST1801-B2 10\"",
       "categoria": "Ferramentas",
       "preco": 1299,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Usada só 1 mês · Completa com suporte",
+      "estadoUsado": true,
+      "specs": "1.800W, 220V, disco de 254 mm, 4.800 rpm, corte máx. 80 mm a 90° / 50 mm a 45°, mesa extensível com guia lateral. Será limpa antes da entrega.",
+      "fotos": [
+        "fotos/22-serra-de-bancada-stanley-sst1801-b2-10-1.jpg",
+        "fotos/22-serra-de-bancada-stanley-sst1801-b2-10-2.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1342557068006268"
     },
     {
+      "id": 23,
       "titulo": "Guincho de transferência Eleve hidráulico até 150 kg",
       "categoria": "Saúde e mobilidade",
       "preco": 1799,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Usado uma vez · Completo e funcionando",
+      "estadoUsado": true,
+      "specs": "Para idosos, acamados ou mobilidade reduzida: cama, cadeira de rodas, vaso e banho. Base com rodízios, braço/coluna, cabide e rede azul. Desmonta para transportar. Primeira foto ilustrativa do fabricante, com o equipamento montado; as fotos seguintes são do equipamento real, desmontado.",
+      "fotos": [
+        "fotos/23-guincho-de-transferencia-eleve-hidraulico-1.jpg",
+        "fotos/23-guincho-de-transferencia-eleve-hidraulico-2.jpg",
+        "fotos/23-guincho-de-transferencia-eleve-hidraulico-3.jpg",
+        "fotos/23-guincho-de-transferencia-eleve-hidraulico-4.jpg",
+        "fotos/23-guincho-de-transferencia-eleve-hidraulico-5.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/916787974831522"
     },
     {
+      "id": 24,
       "titulo": "Copo térmico Quati 473 ml com tampa",
       "categoria": "Casa e cozinha",
       "preco": 69,
-      "vendido": false
+      "quantidade": 5,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "cada",
+      "unidade": "un.",
+      "estado": "Novos · Laranja, preto, azul, verde e branco",
+      "estadoUsado": false,
+      "specs": "Uma unidade de cada cor: laranja, preto, azul, verde e branco. Aço inoxidável, parede dupla com isolamento a vácuo, quente até 6h e frio até 12h, tampa transparente. A foto principal é do laranja; a segunda foto mostra os demais embalados.",
+      "fotos": [
+        "fotos/24-copo-termico-quati-473-ml-com-tampa-1.jpg",
+        "fotos/24-copo-termico-quati-473-ml-com-tampa-2.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/2272947534095871"
     },
     {
+      "id": 25,
       "titulo": "Sensor de graduação 8mm Protti PT222",
       "categoria": "Peças têxteis",
       "preco": 160,
-      "vendido": false
+      "quantidade": 19,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "cada",
+      "unidade": "un.",
+      "estado": "Novos, no saquinho",
+      "estadoUsado": false,
+      "specs": "Sensor de graduação 8mm para máquina retilínea Protti PT222. Peça nova, no saquinho, com cabo. Preço por unidade; estoque de {quantidade} unidades — confirmar a quantidade disponível no WhatsApp.",
+      "fotos": [
+        "fotos/25-sensor-de-graduacao-8mm-protti-pt222-1.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/4213788745597294"
     },
     {
+      "id": 26,
       "titulo": "Sensor 12mm fim de curso Protti PT222 / PT223 / PT242",
       "categoria": "Peças têxteis",
       "preco": 160,
-      "vendido": false
+      "quantidade": 22,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "cada",
+      "unidade": "un.",
+      "estado": "Novos, no saquinho",
+      "estadoUsado": false,
+      "specs": "Sensor indutivo 12mm de fim de curso para máquinas retilíneas Protti PT222, PT223 e PT242. Peça nova, no saquinho, com cabo. Preço por unidade; estoque de {quantidade} unidades — confirmar a quantidade disponível no WhatsApp.",
+      "fotos": [
+        "fotos/26-sensor-12mm-fim-de-curso-protti-pt222-pt22-1.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/2405630973528041"
     },
     {
+      "id": 27,
       "titulo": "Par de flight cases sob medida p/ dBTechnologies ES802",
       "categoria": "Áudio",
       "preco": 1999,
-      "vendido": false
+      "quantidade": null,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "o par",
+      "unidade": null,
+      "estado": "Par · Usados, pouco uso · Rodízios ok",
+      "estadoUsado": true,
+      "specs": "Dois flight cases profissionais feitos sob medida para o sistema dBTechnologies ES802 (sub de 12\" + 2 colunas). Cada um mede 90 × 67 × 60 cm (comprimento × profundidade × altura, sem contar as rodas). Perfis de alumínio, cantoneiras bola, alças embutidas, rodízios funcionando e encaixes de empilhamento no tampo. Interior com divisórias e espuma moldadas para o kit, incluindo compartimento para os suportes/flanges — também serve para outro equipamento adaptando o interior. Parados desde que o equipamento foi retirado deles. Preço pelo par; o sistema de som não está incluso.",
+      "fotos": [
+        "fotos/27-par-de-flight-cases-sob-medida-p-dbtechnol-1.jpg",
+        "fotos/27-par-de-flight-cases-sob-medida-p-dbtechnol-2.jpg",
+        "fotos/27-par-de-flight-cases-sob-medida-p-dbtechnol-3.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1656463846280778"
     },
     {
+      "id": 28,
       "titulo": "Encoder Protti PT222 / PT242",
       "categoria": "Peças têxteis",
       "preco": 249,
-      "vendido": false
+      "quantidade": null,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "",
+      "unidade": null,
+      "estado": "Novo · Fabricado e testado pelo vendedor",
+      "estadoUsado": false,
+      "specs": "Encoder fabricado e testado pelo vendedor para máquinas retilíneas Protti PT222 e PT242 (a PT223 não usa esta peça). Estoque sob consulta. Retirada em Blumenau/SC ou envio a combinar.",
+      "fotos": [
+        "fotos/28-encoder-protti-pt222-pt242-1.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1828674768352358"
     },
     {
+      "id": 29,
       "titulo": "Gabinete Gamer Cougar Archon 2 Mesh RGB Branco",
       "categoria": "Informática",
       "preco": 299,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Novo na caixa",
+      "estadoUsado": false,
+      "specs": "Mid-tower branco com frente mesh e lateral de vidro temperado. 3 fans ARGB inclusos, com sincronização com a placa-mãe. Suporta placas ATX, Micro-ATX e Mini-ITX; water cooler de até 360 mm na frente e 240 mm no topo; placa de vídeo de até 315 mm e cooler de CPU de até 170 mm. Painel frontal com 2× USB 3.0, 1× USB 2.0, áudio e botão de controle do RGB.",
+      "fotos": [
+        "fotos/29-gabinete-gamer-cougar-archon-2-mesh-rgb-br-1.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/590668663848523"
     },
     {
+      "id": 30,
       "titulo": "Gabinete Gamer DarkFlash DLM23 Branco RGB",
       "categoria": "Informática",
       "preco": 349,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Novo na caixa",
+      "estadoUsado": false,
+      "specs": "Mid-tower branco com lateral de vidro temperado articulada e iluminação RGB no painel frontal. Suporta placas Micro-ATX e Mini-ITX; water cooler de até 240 mm e até 5 fans. Painel frontal com USB 3.0. Foto ilustrativa do modelo.",
+      "fotos": [
+        "fotos/30-gabinete-gamer-darkflash-dlm23-branco-rgb-1.jpg",
+        "fotos/30-gabinete-gamer-darkflash-dlm23-branco-rgb-2.jpg",
+        "fotos/30-gabinete-gamer-darkflash-dlm23-branco-rgb-3.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/29417830877912244"
     },
     {
+      "id": 31,
       "titulo": "Assador Rotativo a Gás Arke AGR-05 5 Espetos",
       "categoria": "Casa e cozinha",
       "preco": 729,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Usado, bem conservado",
+      "estadoUsado": true,
+      "specs": "5 espetos giratórios (4 simples + 1 triplo, até 1,5 kg por espeto), 2 queimadores infravermelhos com controle individual, vidro curvo, bandeja coletora de gordura e motor bivolt. Funciona com botijão GLP (botijão não incluso).",
+      "fotos": [
+        "fotos/31-assador-rotativo-a-gas-arke-agr-05-5-espet-1.jpg",
+        "fotos/31-assador-rotativo-a-gas-arke-agr-05-5-espet-2.jpg",
+        "fotos/31-assador-rotativo-a-gas-arke-agr-05-5-espet-3.jpg",
+        "fotos/31-assador-rotativo-a-gas-arke-agr-05-5-espet-4.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1185403417471302"
     },
     {
+      "id": 32,
       "titulo": "Casco de Botijão de Gás P13 Vazio",
       "categoria": "Casa e cozinha",
       "preco": 160,
-      "vendido": true
+      "quantidade": 1,
+      "vendido": true,
+      "novo": false,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Usado · Vazio",
+      "estadoUsado": true,
+      "specs": "Casco P13 (13 kg) vazio, pronto para troca na distribuidora.",
+      "fotos": [
+        "fotos/32-casco-de-botijao-de-gas-p13-vazio-1.jpg"
+      ],
+      "marketplace": ""
     },
     {
+      "id": 33,
       "titulo": "Cooler Aerocool Cylon 3H ARGB PWM",
       "categoria": "Informática",
       "preco": 129,
-      "vendido": false
+      "quantidade": 1,
+      "vendido": false,
+      "novo": false,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Pouco usado · Na caixa",
+      "estadoUsado": true,
+      "specs": "Fan de 120 mm PWM (600–1800 rpm), anel ARGB +5V 3 pinos, 3 heat pipes de 6 mm, TDP de 125W e altura de 98 mm. Compatível com Intel LGA1700/1200/115X e AMD AM4/AM3/AM2/FM.",
+      "fotos": [
+        "fotos/33-cooler-aerocool-cylon-3h-argb-pwm-1.jpg",
+        "fotos/33-cooler-aerocool-cylon-3h-argb-pwm-2.jpg"
+      ],
+      "marketplace": "https://www.facebook.com/marketplace/item/1855460345374631"
     },
     {
+      "id": 34,
       "titulo": "Processador AMD Ryzen 5 4600G com cooler original Wraith",
       "categoria": "Informática",
       "preco": 499,
-      "vendido": true
+      "quantidade": 1,
+      "vendido": true,
+      "novo": false,
+      "precoNota": "",
+      "unidade": "un.",
+      "estado": "Usado, funcionando · Com cooler original Wraith",
+      "estadoUsado": true,
+      "specs": "6 núcleos/12 threads, 3,7 GHz base e 4,2 GHz boost, vídeo integrado Radeon Vega 7, soquete AM4 e memória DDR4. Sobrou de um upgrade e acompanha o cooler original Wraith.",
+      "fotos": [
+        "fotos/34-processador-amd-ryzen-5-4600g-com-cooler-o-1.jpg",
+        "fotos/34-processador-amd-ryzen-5-4600g-com-cooler-o-2.jpg"
+      ],
+      "marketplace": ""
     }
   ]
 }

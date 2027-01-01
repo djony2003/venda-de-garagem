@@ -975,8 +975,10 @@
         return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
       }
       function linkWhats(item) {
+        var linkItem = location.href.split("#")[0] + "#item-" + ITENS.indexOf(item);
         var msg = "Olá! Vi na página de vendas o item " + item.titulo +
-          " por " + fmtPreco(item.preco) + ". Ainda está disponível?";
+          " por " + fmtPreco(item.preco) + ". Ainda está disponível?\n" +
+          "Link do item: " + linkItem;
         return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(msg);
       }
 

@@ -1,7 +1,7 @@
 {
   "loja": "DNunesTech",
   "site": "http://dnunestech.com.br",
-  "atualizadoEm": "2027-01-01T13:17:38-03:00",
+  "atualizadoEm": "2027-01-01T13:29:17-03:00",
   "itens": [
     {
       "id": 0,
@@ -343,7 +343,7 @@
       "titulo": "Mouse Redragon Brancoala B703 edição especial",
       "categoria": "Periféricos",
       "preco": 99,
-      "quantidade": 2,
+      "quantidade": 1,
       "vendido": false,
       "novo": false,
       "precoNota": "",

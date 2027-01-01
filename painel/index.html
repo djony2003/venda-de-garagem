@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR" data-base="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'" />
+    <title>Painel DNunesTech</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="painel.css" />
+  </head>
+  <body>
+    <header class="topo">
+      <h1>Painel <span>DNunesTech</span></h1>
+      <button type="button" id="sair" hidden>Sair</button>
+    </header>
+
+    <main>
+      <!-- Entrada: a chave fica só neste aparelho -->
+      <form id="entrada" hidden>
+        <h2>Entrar com a chave do GitHub</h2>
+        <p>A chave fica guardada só neste aparelho e é enviada apenas ao GitHub. Não mande essa chave para ninguém, nem por mensagem.</p>
+        <label for="chave">Chave de acesso</label>
+        <input id="chave" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…" />
+        <label class="marca"><input id="lembrar" type="checkbox" /> Continuar conectado neste aparelho</label>
+        <button type="submit" class="principal">Entrar</button>
+        <details>
+          <summary>Como criar a chave</summary>
+          <ol>
+            <li>Abra <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">a página de chaves do GitHub</a>.</li>
+            <li>Dê um nome, como "Painel da loja", e escolha uma validade.</li>
+            <li>Em <b>Repository access</b>, escolha <b>Only select repositories</b> e marque só o <b>venda-de-garagem</b>.</li>
+            <li>Em <b>Permissions</b>, adicione <b>Contents</b> e mude para <b>Read and write</b>. Não marque mais nada.</li>
+            <li>Gere a chave, copie e cole aqui em cima.</li>
+          </ol>
+        </details>
+      </form>
+
+      <section id="loja" hidden>
+        <div id="pendentes" class="pendentes" hidden>
+          <h2>Falta atualizar no Facebook</h2>
+          <ul id="lista-pendentes"></ul>
+        </div>
+        <div class="ferramentas">
+          <label class="so-leitor" for="busca">Buscar produto</label>
+          <input id="busca" type="search" placeholder="Buscar produto" autocomplete="off" />
+          <button type="button" id="editar" class="principal" aria-pressed="false">Editar</button>
+        </div>
+        <div class="linha">
+          <p id="resumo"></p>
+          <button type="button" id="copiar" class="texto">Copiar lista</button>
+        </div>
+        <ul id="produtos"></ul>
+      </section>
+      <p id="aviso" role="status"></p>
+    </main>
+
+    <div id="barra" class="barra" hidden>
+      <p id="contagem"></p>
+      <button type="button" id="descartar">Descartar</button>
+      <button type="button" id="revisar" class="salvar">Revisar e salvar</button>
+    </div>
+
+    <dialog id="revisao" aria-labelledby="revisao-titulo">
+      <h2 id="revisao-titulo">Confira antes de salvar</h2>
+      <ul id="mudancas"></ul>
+      <p id="erro" class="erro" role="alert"></p>
+      <div class="acoes">
+        <button type="button" id="voltar">Voltar</button>
+        <button type="button" id="salvar" class="salvar">Salvar no site</button>
+      </div>
+    </dialog>
+    <script src="painel.js"></script>
+  </body>
+</html>

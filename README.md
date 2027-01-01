@@ -15,3 +15,7 @@ Para mudar preço, quantidade ou marcar como vendido, edite **somente o `itens.j
 - Nas descrições (`specs`), `{quantidade}` e `{preco}` são trocados sozinhos pelos valores do item.
 - Produto novo: coloque as fotos na pasta `fotos/` e os caminhos em `fotos`. A primeira é a capa.
 - `css/estilo.css` é o visual e `js/loja.js` é o comportamento. Não precisam mudar para atualizar produtos.
+
+## Painel de edição
+
+Em `dnunestech.com.br/painel/` dá para mudar preço, quantidade e vendido pelo celular. Ele grava o `itens.json` nesta branch com uma chave do GitHub, que fica só no aparelho do dono. Nunca coloque a chave neste repositório.

@@ -13,7 +13,7 @@ var ICON_WHATS = '<svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true
 var ICON_FACE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg>';
 
 function fmtPreco(v) {
-  return "R$ " + v.toLocaleString("pt-BR");
+  return "R$ " + v.toLocaleString("pt-BR", v % 1 ? { minimumFractionDigits: 2 } : {});
 }
 function normalizar(s) {
   return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
